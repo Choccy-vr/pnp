@@ -2378,6 +2378,12 @@
 		(uuid "ce045aea-1d0b-40f9-93f3-41295ee23d56")
 	)
 	(junction
+		(at 147.32 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d3d8ce07-5517-40e4-a87a-c06fa55caedf")
+	)
+	(junction
 		(at 152.4 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3045,6 +3051,16 @@
 	)
 	(wire
 		(pts
+			(xy 147.32 120.65) (xy 147.32 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3fb23b1-2495-40c0-b5ef-96c62a9f1505")
+	)
+	(wire
+		(pts
 			(xy 52.07 19.05) (xy 57.15 19.05)
 		)
 		(stroke
@@ -3202,6 +3218,16 @@
 			(type default)
 		)
 		(uuid "d8da2c22-ce8d-4c3e-ba5d-bc4a842125db")
+	)
+	(wire
+		(pts
+			(xy 129.54 120.65) (xy 147.32 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db393242-6f1a-41a2-8bb6-0b91f14fb6b2")
 	)
 	(wire
 		(pts
@@ -3434,6 +3460,28 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "VBUS"
+		(shape input)
+		(at 129.54 113.03 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3155f220-3050-4d85-aec6-62a42b6c5f9d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 129.54 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -3840,135 +3888,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 129.54 120.65) (xy 147.32 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "db393242-6f1a-41a2-8bb6-0b91f14fb6b2")
-	)
-	(wire
-		(pts
-			(xy 147.32 120.65) (xy 147.32 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b3fb23b1-2495-40c0-b5ef-96c62a9f1505")
-	)
-	(junction
-		(at 147.32 111.76)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d3d8ce07-5517-40e4-a87a-c06fa55caedf")
-	)
-	(global_label "VBUS"
-		(shape input)
-		(at 129.54 113.03 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3155f220-3050-4d85-aec6-62a42b6c5f9d")
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 129.54 116.84 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c4500000-0000-4000-8000-000000000045")
-		(property "Reference" "C45"
-			(at 132.08 115.57 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1uF 25V"
-			(at 132.08 118.11 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 129.54 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 129.54 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 129.54 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C52923"
-			(at 129.54 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2297541c-5fb0-4c64-baa2-b0b06e26b6f8")
-		)
-		(pin "2"
-			(uuid "878bb9bb-2622-4e96-b141-df5f26276446")
-		)
-		(instances
-			(project "pnp"
-				(path "/6d51dd64-52c3-4336-928d-40ccd81eda86/07c21a52-eab5-4ff7-8ecd-a96656b5e369"
-					(reference "C45")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -7129,6 +7048,98 @@
 			(project "pnp"
 				(path "/6d51dd64-52c3-4336-928d-40ccd81eda86/07c21a52-eab5-4ff7-8ecd-a96656b5e369"
 					(reference "#PWR037")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 129.54 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c4500000-0000-4000-8000-000000000045")
+		(property "Reference" "C45"
+			(at 132.08 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF 25V"
+			(at 132.08 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 129.54 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 129.54 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C52923"
+			(at 129.54 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2297541c-5fb0-4c64-baa2-b0b06e26b6f8")
+		)
+		(pin "2"
+			(uuid "878bb9bb-2622-4e96-b141-df5f26276446")
+		)
+		(instances
+			(project "pnp"
+				(path "/6d51dd64-52c3-4336-928d-40ccd81eda86/07c21a52-eab5-4ff7-8ecd-a96656b5e369"
+					(reference "C45")
 					(unit 1)
 				)
 			)

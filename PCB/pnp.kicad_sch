@@ -9583,6 +9583,26 @@
 		)
 		(uuid "ff63d9ab-856e-4d74-b30e-4fd8627e4856")
 	)
+	(label "PI_USB_-"
+		(at 34.29 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4fc8a74f-da39-486b-99a1-f6397f1dcdd1")
+	)
+	(label "PI_USB_+"
+		(at 34.29 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "da501af4-4172-445d-bbbf-f471a82ee05b")
+	)
 	(global_label "STEP_2"
 		(shape input)
 		(at 91.44 111.76 0)
