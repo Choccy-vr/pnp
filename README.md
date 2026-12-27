@@ -18,6 +18,7 @@ As of v1, this is purely manual, but I have designed it to be super easy to add 
 * easy controls
 * expansion possible with expansion port
 * Simple, Cheap Design
+* and more
 
 ## BOM
 See BOM.csv
