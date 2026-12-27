@@ -10,6 +10,15 @@ It uses all off-the-shelf components except the PCB to reduce cost.
 ## Automation
 As of v1, this is purely manual, but I have designed it to be super easy to add a vision system, etc to add automation later down the road.
 
+## Features
+* USB-C Power
+* Motor Z axis
+* Motor Theta axis
+* off-the-shelf components
+* easy controls
+* expansion possible with expansion port
+* Simple, Cheap Design
+
 ## BOM
 See BOM.csv
 ## Pictures
