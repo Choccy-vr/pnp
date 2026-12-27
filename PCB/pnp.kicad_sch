@@ -7365,7 +7365,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 124.46) (xy 36.83 124.46)
+			(xy 34.29 128.27) (xy 36.83 128.27)
 		)
 		(stroke
 			(width 0)
@@ -7445,7 +7445,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 124.46) (xy 26.67 124.46)
+			(xy 25.4 128.27) (xy 26.67 128.27)
 		)
 		(stroke
 			(width 0)
@@ -7602,6 +7602,16 @@
 			(type default)
 		)
 		(uuid "19d45404-1d80-4b64-8e26-8fe0c58881db")
+	)
+	(wire
+		(pts
+			(xy 25.4 128.27) (xy 25.4 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a3f3c34-3340-4c9d-a070-8c634b5208fb")
 	)
 	(wire
 		(pts
@@ -9365,6 +9375,16 @@
 	)
 	(wire
 		(pts
+			(xy 36.83 128.27) (xy 36.83 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6985332-fbaa-4496-8c11-6b58273b92f9")
+	)
+	(wire
+		(pts
 			(xy 153.67 111.76) (xy 158.75 111.76)
 		)
 		(stroke
@@ -9594,7 +9614,7 @@
 		(uuid "4fc8a74f-da39-486b-99a1-f6397f1dcdd1")
 	)
 	(label "PI_USB_+"
-		(at 34.29 124.46 0)
+		(at 34.29 128.27 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13039,7 +13059,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2933067"
+		(property "LCSC" "C25741"
 			(at 138.43 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -13822,7 +13842,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C64042"
+		(property "LCSC" "C11616"
 			(at 138.43 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -17407,7 +17427,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2933067"
+		(property "LCSC" "C25741"
 			(at 138.43 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -21081,7 +21101,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C64042"
+		(property "LCSC" "C11616"
 			(at 138.43 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -21604,7 +21624,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 30.48 124.46 90)
+		(at 30.48 128.27 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21615,7 +21635,7 @@
 		(fields_autoplaced yes)
 		(uuid "be888200-1375-4f4c-b8a8-2e6a0ee10a0d")
 		(property "Reference" "R15"
-			(at 30.48 118.11 90)
+			(at 30.48 121.92 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21625,7 +21645,7 @@
 			)
 		)
 		(property "Value" "27"
-			(at 30.48 120.65 90)
+			(at 30.48 124.46 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21635,7 +21655,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 30.48 126.238 90)
+			(at 30.48 130.048 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21646,7 +21666,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 30.48 124.46 0)
+			(at 30.48 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21657,7 +21677,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 30.48 124.46 0)
+			(at 30.48 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21667,8 +21687,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C2909343"
-			(at 30.48 124.46 0)
+		(property "LCSC" "C25092"
+			(at 30.48 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23889,7 +23909,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C20625731"
 			(at 128.27 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -24934,7 +24954,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2909343"
+		(property "LCSC" "C25092"
 			(at 30.48 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -25786,7 +25806,6 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
@@ -25796,7 +25815,7 @@
 		)
 		(uuid "30bd7ef6-6042-4e5d-95f7-173c58395c3f")
 		(property "Sheetname" "Vaccum"
-			(at 200.66 91.9984 0)
+			(at 210.058 102.108 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
